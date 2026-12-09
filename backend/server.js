@@ -27,7 +27,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser()); 
 
 
-const MONGO_URI = process.env.MONGO_URI || 'mongodb+srv://MatiasFull1:MatiasSuertazo@cluster0.0xni1q9.mongodb.net/suerteDB?retryWrites=true&w=majority';
+const MONGO_URI = process.env.MONGO_URI;
 
 mongoose.connect(MONGO_URI)
     .then(() => console.log('✅ Backend: Conectado a MongoDB Atlas'))
